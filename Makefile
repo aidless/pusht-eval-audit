@@ -1,6 +1,6 @@
 PY := .venv/bin/python
 
-.PHONY: setup fetch analyze audit test reproduce clean
+.PHONY: setup fetch analyze audit html test reproduce clean
 
 setup:
 	uv venv --python 3.12 .venv
@@ -15,10 +15,13 @@ analyze:
 audit:
 	$(PY) scripts/03_audit_dataset.py
 
+html:
+	$(PY) scripts/04_make_html.py
+
 test:
 	$(PY) -m pytest -q
 
-reproduce: fetch analyze audit test
+reproduce: fetch analyze audit html test
 
 clean:
 	rm -rf results/figures/*.png results/*.json results/*.csv
