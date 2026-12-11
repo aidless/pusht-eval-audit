@@ -2,6 +2,8 @@
 
 The local machine used for the audit has no GPU. This runbook is for re-running the policies on a GPU host (AutoDL, RunPod, or a lab server) so the analysis can use 100+ fresh seeds per checkpoint instead of the public logs.
 
+> **Version note.** These PushT checkpoints are 2023–2024 models. They are used here as a reproduction/comparison case, not as a default baseline for new experiments. Record each model's version and release date in the experiment log; for new comparisons, use current (2026) checkpoints such as π0.7, GR00T 2, or Qwen-VLA, and state why the older checkpoint is included.
+
 ## 0. What you need
 
 - A GPU with at least 16 GB of memory (RTX 4080/4090 is enough for PushT).
