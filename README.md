@@ -8,6 +8,8 @@
 
 This is a small, reproducible measurement study — not a policy-training project. It asks a question that matters for embodied AI: **how much of a reported robot-learning result is the policy, and how much is the scoring rule?**
 
+Author: [@aidless](https://github.com/aidless).
+
 ---
 
 ## Headline results

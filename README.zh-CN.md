@@ -6,6 +6,8 @@
 
 [English README](README.md) · [完整报告](REPORT.md) · [HTML 版本](docs/index.html)
 
+作者：[@aidless](https://github.com/aidless)
+
 ---
 
 ## 三个发现
