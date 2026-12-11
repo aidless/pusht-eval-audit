@@ -4,6 +4,8 @@
 
 **One-line:** Five public PushT checkpoints, 500 episodes each. The reported `success` flag matches the environment's `coverage >= 0.95` rule exactly (0 / 2,500 mismatches). But lowering the bar by five coverage points raises success by **13.6–28.6 percentage points**, and the "best" checkpoint changes when you rank by success rate instead of mean cumulative reward.
 
+中文版：[README.zh-CN.md](README.zh-CN.md).
+
 This is a small, reproducible measurement study — not a policy-training project. It asks a question that matters for embodied AI: **how much of a reported robot-learning result is the policy, and how much is the scoring rule?**
 
 ---
