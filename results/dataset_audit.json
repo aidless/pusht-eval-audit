@@ -1,0 +1,87 @@
+{
+  "dataset": "/home/liuzewen/embodied-vla-lab/data/pusht",
+  "episodes": {
+    "n_episodes": 206,
+    "n_frames": 25650,
+    "mean": 124.51456310679612,
+    "std": 35.67437122769118,
+    "cv": 0.28650762077599934,
+    "min": 49,
+    "p25": 99.0,
+    "median": 122.0,
+    "p75": 148.0,
+    "max": 246,
+    "outliers_z_gt_2_5": 2
+  },
+  "timestamps": {
+    "expected_dt": 0.1,
+    "mean_dt": 0.09999999403953552,
+    "median_dt": 0.09999990463256836,
+    "max_abs_deviation": 1.5273690223693848e-06,
+    "non_monotonic_steps": 0
+  },
+  "actions": {
+    "shape": [
+      25650,
+      2
+    ],
+    "dim": 2,
+    "min": [
+      12.0,
+      25.0
+    ],
+    "max": [
+      511.0,
+      511.0
+    ],
+    "mean": [
+      228.23965454101562,
+      293.98907470703125
+    ],
+    "std": [
+      101.59954833984375,
+      96.03692626953125
+    ],
+    "zero_fraction": 0.0,
+    "saturation_fraction_at_0_or_512": 0.0,
+    "mean_abs_first_delta": 6.3736395835876465,
+    "p95_abs_first_delta": 8.859895706176758,
+    "mean_abs_second_delta": 3.3603689670562744,
+    "p95_abs_second_delta": 4.53687858581543,
+    "tracking_error_median": 11.582897186279297,
+    "tracking_error_p95": 33.470703125,
+    "state_action_corr_dim0": 0.9803140644813476,
+    "state_action_corr_dim1": 0.9783770544865223
+  },
+  "labels": {
+    "tasks": 1,
+    "task_indices": [
+      0
+    ],
+    "success_labels": [
+      false
+    ],
+    "success_true": 0,
+    "done_true": 412,
+    "done_per_episode": {
+      "2": 206
+    },
+    "episodes_with_multiple_done": 206,
+    "episodes_with_duplicated_terminal_reward": 206,
+    "splits": {
+      "train": "0:206"
+    },
+    "fps": 10.0
+  },
+  "video": {
+    "available": true,
+    "sampled_frames": 1283,
+    "brightness_mean": 249.29481074629774,
+    "brightness_std": 0.4754102731911338,
+    "blur_laplacian_median": 851.2238426208496,
+    "blur_laplacian_p05": 614.6720977029682,
+    "consecutive_mean_abs_diff_median": 3.9769965410232544,
+    "near_duplicate_fraction_diff_lt_1": 0.04758190327613104,
+    "static_fraction_diff_lt_0_1": 0.0
+  }
+}

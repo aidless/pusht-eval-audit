@@ -1,0 +1,111 @@
+{
+  "n_models": 5,
+  "n_episodes_per_model": 500,
+  "models": [
+    "Amandee/diffusion_transformer_pusht",
+    "lerobot/diffusion_pusht",
+    "lerobot/diffusion_pusht_keypoints",
+    "lerobot/vqbet_pusht",
+    "osanseviero/diffusion_pusht"
+  ],
+  "reported_rule_mismatches": 0,
+  "headline": {
+    "lerobot/diffusion_pusht_keypoints": {
+      "success_reported": 0.71,
+      "success_095": 0.71,
+      "success_090": 0.942,
+      "gap_pp": 23.200000000000003,
+      "mean_sum_reward": 101.65968025626222
+    },
+    "lerobot/diffusion_pusht": {
+      "success_reported": 0.654,
+      "success_095": 0.654,
+      "success_090": 0.878,
+      "gap_pp": 22.400000000000002,
+      "mean_sum_reward": 104.83847404039778
+    },
+    "osanseviero/diffusion_pusht": {
+      "success_reported": 0.638,
+      "success_095": 0.638,
+      "success_090": 0.88,
+      "gap_pp": 24.2,
+      "mean_sum_reward": 108.0149595484424
+    },
+    "lerobot/vqbet_pusht": {
+      "success_reported": 0.57,
+      "success_095": 0.57,
+      "success_090": 0.706,
+      "gap_pp": 13.600000000000001,
+      "mean_sum_reward": 87.21903423906761
+    },
+    "Amandee/diffusion_transformer_pusht": {
+      "success_reported": 0.32,
+      "success_095": 0.32,
+      "success_090": 0.606,
+      "gap_pp": 28.599999999999998,
+      "mean_sum_reward": 97.47008691630411
+    }
+  },
+  "rank_flip": [
+    {
+      "model": "lerobot/diffusion_pusht_keypoints",
+      "model_label": "Diffusion (keypoints)",
+      "success_095": 0.71,
+      "success_090": 0.942,
+      "mean_sum_reward": 101.65968025626222,
+      "rank_success_095": 1,
+      "rank_success_090": 1,
+      "rank_sum": 3,
+      "rank_change_095_vs_sum": -2,
+      "rank_change_090_vs_sum": -2
+    },
+    {
+      "model": "lerobot/diffusion_pusht",
+      "model_label": "Diffusion (lerobot)",
+      "success_095": 0.654,
+      "success_090": 0.878,
+      "mean_sum_reward": 104.83847404039778,
+      "rank_success_095": 2,
+      "rank_success_090": 3,
+      "rank_sum": 2,
+      "rank_change_095_vs_sum": 0,
+      "rank_change_090_vs_sum": 1
+    },
+    {
+      "model": "osanseviero/diffusion_pusht",
+      "model_label": "Diffusion (re-upload)",
+      "success_095": 0.638,
+      "success_090": 0.88,
+      "mean_sum_reward": 108.0149595484424,
+      "rank_success_095": 3,
+      "rank_success_090": 2,
+      "rank_sum": 1,
+      "rank_change_095_vs_sum": 2,
+      "rank_change_090_vs_sum": 1
+    },
+    {
+      "model": "lerobot/vqbet_pusht",
+      "model_label": "VQ-BeT",
+      "success_095": 0.57,
+      "success_090": 0.706,
+      "mean_sum_reward": 87.21903423906762,
+      "rank_success_095": 4,
+      "rank_success_090": 4,
+      "rank_sum": 5,
+      "rank_change_095_vs_sum": -1,
+      "rank_change_090_vs_sum": -1
+    },
+    {
+      "model": "Amandee/diffusion_transformer_pusht",
+      "model_label": "Diffusion Transformer",
+      "success_095": 0.32,
+      "success_090": 0.606,
+      "mean_sum_reward": 97.47008691630411,
+      "rank_success_095": 5,
+      "rank_success_090": 5,
+      "rank_sum": 4,
+      "rank_change_095_vs_sum": 1,
+      "rank_change_090_vs_sum": 1
+    }
+  ]
+}

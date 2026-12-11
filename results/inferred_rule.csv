@@ -1,0 +1,6 @@
+model,model_label,success_min_reward,failure_max_reward,failure_max_coverage,mismatches_vs_ge_1_0,n
+Amandee/diffusion_transformer_pusht,Diffusion Transformer,1.0,0.999982961237741,0.9499838131758539,0,500
+lerobot/diffusion_pusht,Diffusion (lerobot),1.0,0.9997452469795517,0.949757984630574,0,500
+lerobot/diffusion_pusht_keypoints,Diffusion (keypoints),1.0,0.9996304590263801,0.9496489360750611,0,500
+lerobot/vqbet_pusht,VQ-BeT,1.0,0.9992486212660123,0.9492861902027117,0,500
+osanseviero/diffusion_pusht,Diffusion (re-upload),1.0,0.9999936661377301,0.9499939828308436,0,500
