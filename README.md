@@ -161,3 +161,7 @@ REPORT.md           # longer write-up, methods and limitations
 - Dataset: [`lerobot/pusht`](https://huggingface.co/datasets/lerobot/pusht) (206 episodes, 25,650 frames, 10 fps).
 - Eval logs: [`lerobot/diffusion_pusht`](https://huggingface.co/lerobot/diffusion_pusht), [`lerobot/diffusion_pusht_keypoints`](https://huggingface.co/lerobot/diffusion_pusht_keypoints), [`lerobot/vqbet_pusht`](https://huggingface.co/lerobot/vqbet_pusht), [`Amandee/diffusion_transformer_pusht`](https://huggingface.co/Amandee/diffusion_transformer_pusht), [`osanseviero/diffusion_pusht`](https://huggingface.co/osanseviero/diffusion_pusht).
 - Environment: [`gym-pusht`](https://github.com/huggingface/gym-pusht); `success_threshold = 0.95` in `gym_pusht/envs/pusht.py`.
+
+## License
+
+MIT. See [`LICENSE`](LICENSE).
