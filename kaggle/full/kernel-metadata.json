@@ -1,7 +1,7 @@
 {
-  "id": "liuzewen/pusht-gpu-probe",
-  "title": "pusht-gpu-probe",
-  "code_file": "probe.ipynb",
+  "id": "liuzewen/pusht-eval-gpu-v2",
+  "title": "pusht-eval-gpu-v2",
+  "code_file": "full.ipynb",
   "language": "python",
   "kernel_type": "notebook",
   "is_private": true,
