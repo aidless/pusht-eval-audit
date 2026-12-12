@@ -4,7 +4,7 @@
 
 **一句话**：五个公开 PushT checkpoint、每个 500 条 episode。报告的 `success` 与环境自带的 `coverage >= 0.95` 规则完全一致（2,500 条里 0 条不一致）。但把门槛只降 5 个 coverage 点（0.95 → 0.90），成功率就上涨 **13.6–28.6 个百分点**；按 success 排名和按累计奖励排名，冠军不是同一个。
 
-[English README](README.md) · [完整报告](REPORT.md) · [HTML 版本](docs/index.html) · **在线页面：** [aidless.github.io/pusht-eval-audit](https://aidless.github.io/pusht-eval-audit/)
+[English README](README.md) · [完整报告](REPORT.md) · [HTML 版本](docs/index.html) · **在线页面：** [aidless.github.io/pusht-eval-audit](https://aidless.github.io/pusht-eval-audit/) · [中文长文](docs/blog/2026-12-12-pusht-eval-audit.md)
 
 作者：[@aidless](https://github.com/aidless)
 
