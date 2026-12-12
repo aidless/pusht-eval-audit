@@ -6,10 +6,12 @@ The local machine has no GPU. This directory contains a private Kaggle notebook 
 
 ```bash
 kaggle kernels push -p kaggle/full
-kaggle kernels status liuzewen123/pusht-eval-gpu-v2
+kaggle kernels status <your-username>/pusht-eval-gpu-v2
 ```
 
-The notebook is private (`is_private: true`) and GPU-enabled. It handles both cases:
+The notebook is private (`is_private: true`) and GPU-enabled. Before pushing, set `kernel-metadata.json` `id` to `<your-username>/pusht-eval-gpu-v2`.
+
+**Phone verification required.** Kaggle gives unverified accounts CPU-only sessions with no internet (DNS resolution fails, `torch` is the CPU build, `nvidia-smi` is absent). Verify your phone number in Account Settings first, otherwise `pip install lerobot` will fail with `No matching distribution found` and the run will have no GPU. This was confirmed on 2026-12-12 with a test account: DNS failed for both `pypi.org` and `github.com`, and `torch.cuda.is_available()` was `False`. It handles both cases:
 
 - Python >= 3.12: installs `lerobot[pusht,evaluation]` into the system Python.
 - Python < 3.12: creates a 3.12 venv with `uv`, installs torch + LeRobot, and runs the eval there.
